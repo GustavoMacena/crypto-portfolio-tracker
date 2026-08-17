@@ -1,0 +1,38 @@
+# Environment files - real secrets never get committed, only *.env.example templates
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Secrets / keys - defensive, in case any get dropped into the repo locally
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Node
+node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+postgres_data/
+
+# Logs
+*.log
